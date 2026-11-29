@@ -297,6 +297,8 @@ https://jmp2.uk/plu-6806d519fea7414f33f57016.m3u8?sd=10&rebase=on
 https://jmp2.uk/rok-79eb3a43680e5a9f9689fee074502a3b.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5dcde1317578340009b751d0/featuredImage.jpg" group-title="PLUTO TV",PLUTO TV SERIES
 https://jmp2.uk/plu-5dcde1317578340009b751d0.m3u8?sd=10&rebase=on
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj7nNegvSyHaFZ5u8VfU5tN_NRi9Cd02rfmjnyklaGDQ&s=10" group-title="PLUTO TV",EXPEDIENTES SECRETOS X
+http://cdn.tvar.io/getTk247/231_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/632b5950b515b000079e6b81/featuredImage.jpg" group-title="PLUTO TV",CSI MIAMI
 https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/632b606e12a67b0007c9e371/featuredImage.jpg" group-title="PLUTO TV",CSI NEW YORK
@@ -533,6 +535,8 @@ http://cdn.tvar.io/getTk247/206_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 http://cdn.tvar.io/getTk247/205_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/771/352/png-transparent-the-simpsons-characters-illustration-homer-simpson-marge-simpson-maggie-simpson-lisa-simpson-bart-simpson-the-simpsons-text-cartoon-fictional-character.png" group-title="TV INFANTIL",LOS SIMPSON 24/7 
 http://cdn.tvar.io/getTk247/234_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
+#EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/771/352/png-transparent-the-simpsons-characters-illustration-homer-simpson-marge-simpson-maggie-simpson-lisa-simpson-bart-simpson-the-simpsons-text-cartoon-fictional-character.png" group-title="TV INFANTIL",LOS SIMPSON 24/7 
+http://200.80.230.125:5056/Live/e7e34d90f1ca8c764c09a22bf83f0a83/online-24-7.playlist.m3u8
 #EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/12/464/png-clipart-spider-man-animated-series-animated-film-fernsehserie-others.png" group-title="TV INFANTIL",SPIDER-MAN 24/7
 https://live20.bozztv.com/giatvplayout7/giatv-210702/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/668/489/png-clipart-x-men-logo-professor-x-cyclops-wolverine-x-men-logo-x-men-angle-fictional-characters.png" group-title="TV INFANTIL",X-MEN 24/7
