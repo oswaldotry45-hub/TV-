@@ -525,8 +525,8 @@ https://jmp2.uk/rok-447d63b6da208bb796b69f0383c474a1.m3u8?sd=10&rebase=on
 https://jmp2.uk/rok-e4a278e5f27cc0c97aae4ddbefdbc5e6.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/El_Chavo_%28simple_logo%29.svg/960px-El_Chavo_%28simple_logo%29.svg.png" group-title="TV INFANTIL",CHAVO DEL 8 24/7
 http://cdn.tvar.io/getTk247/210_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
-#EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w500/y35XOCZKWPP0PVUmhrnOjUuKEgm.png" group-title="TV INFANTIL", CHAPULIN COLORADO 24/7
-https://m3u.tvcluboficial.com/free/ReachBot/Kip/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w500/y35XOCZKWPP0PVUmhrnOjUuKEgm.png" group-title="TV INFANTIL",CHAPULIN COLORADO ANIMADO 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-212608/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/93/Chespirito_Cut_1617889980592.png" group-title="TV INFANTIL",CHESPIRITO 24/7
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/153.m3u8
 #EXTINF:-1 tvg-logo="https://es.gizmodo.com/app/uploads/2015/03/buitnaepwwe3imbnh9fs.jpg" group-title="TV INFANTIL",DREAMWORKS
@@ -557,6 +557,8 @@ http://200.80.230.125:5056/Live/e7e34d90f1ca8c764c09a22bf83f0a83/online-24-7.pla
 http://ccf.center:8444/PepinP5529/ad554585fbe6/169575
 #EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/668/489/png-clipart-x-men-logo-professor-x-cyclops-wolverine-x-men-logo-x-men-angle-fictional-characters.png" group-title="TV INFANTIL",X-MEN 24/7
 http://cdn.tvar.io/getTk247/265_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
+#EXTINF:-1 tvg-logo="https://pics.filmaffinity.com/count_duckula-668133099-large.jpg" group-title="TV INFANTIL",CONDE PATULA 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-212609/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="TV INFANTIL",ADULT SWIN ANIME
 http://200.7.99.59:8000/play/a0j6/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="TV INFANTIL",AVI KIDS
