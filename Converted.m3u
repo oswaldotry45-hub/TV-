@@ -337,59 +337,59 @@ https://n9.cl/cayxu/oswaldo/Desktop/manifest.m3u8
 https://7ae9adf49f134692a2be9c23c25d6b46.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/LG-es_GrjngoPeliculasDelOeste-1/playlist.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2022/10/Runtime-Cine-y-Series-en-directo-Online-324x235.png" group-title="RUNTIME TV", RUNTIME CINE SERIES
 https://run-rt-es.otteravision.com/run/rt_es/rt_es.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_accion_16x9.jpg" group-title="RUNTIME TV", RUNTIME ACCIÓN
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_accion_16x9.jpg" group-title="RAKUTEN & RUNTIME TV",RUNTIME ACCIÓN
 https://run-ra-es.otteravision.com/run/ra_es/ra_es.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crimen_16x9.jpg" group-title="RUNTIME TV", RUNTIME CRIMEN
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_crimen_16x9.jpg" group-title="RAKUTEN & RUNTIME TV",RUNTIME CRIMEN
 https://run-cr-es.otteravision.com/run/cr_es/cr_es.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9.jpg" group-title="RUNTIME TV", RUNTIME ROMANCE
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_romance_16x9.jpg" group-title="RAKUTEN & RUNTIME TV", RUNTIME ROMANCE
 https://run-rr-es.otteravision.com/run/rr_es/rr_es.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_thriller_16x9.jpg" group-title="RUNTIME TV", RUNTIME THRILLER TERROR
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_thriller_16x9.jpg" group-title="RAKUTEN & RUNTIME TV", RUNTIME THRILLER TERROR
 https://run-th-es.otteravision.com/run/th_es/th_es.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_comedia_16x9.jpg" group-title="RUNTIME TV", RUNTIME COMEDIA
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_comedia_16x9.jpg" group-title="RAKUTEN & RUNTIME TV", RUNTIME COMEDIA
 https://run-rc-es.otteravision.com/run/rc_es/rc_es.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_clasicos_16x9.jpg" group-title="RUNTIME TV", RUNTIME CLÁSICOS
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/runtime_clasicos_16x9.jpg" group-title="RAKUTEN & RUNTIME TV", RUNTIME CLÁSICOS
 https://run-cl-es.otteravision.com/run/cl_es/cl_es.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://cinefilosfrustrados.com/wp-content/uploads/2023/02/Runtime_trash_16x9-1-696x392.jpg" group-title="RUNTIME TV",RUNTIME TRASH
+#EXTINF:-1 tvg-logo="https://cinefilosfrustrados.com/wp-content/uploads/2023/02/Runtime_trash_16x9-1-696x392.jpg" group-title="RAKUTEN & RUNTIME TV",RUNTIME TRASH
 https://run-rss.otteravision.com/run/rss/rss_720.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/aguilaroja_c_1920x1080_0.jpg" group-title="RUNTIME TV",Águila Roja
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/aguilaroja_c_1920x1080_0.jpg" group-title="RAKUTEN & RUNTIME TV",Águila Roja
 https://djpkijcsi04ot.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-534sg92d7s442/aguro.m3u8
-#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/f5457ac0-sangre_fria_1920x1080_0.jpg" group-title="RUNTIME TV",SANGRE FRIA
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/f5457ac0-sangre_fria_1920x1080_0.jpg" group-title="RAKUTEN & RUNTIME TV",SANGRE FRIA
 https://jmp2.uk/rok-c39d021ed8c95682a82ce6077ac0ab47.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600004JV_20250819T033248SQUARE.png" group-title="RUNTIME TV",Todo Crimen
-https://jmp2.uk/stvp-ES1600004JV
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png" group-title="RUNTIME TV", CINE FEEL GOOD VERDI TV 
-https://jmp2.uk/stvp-ESBC2700012RP
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20251111T011930SQUARE.png" group-title="RUNTIME TV",CINE WESTERN VAQUEROS
-https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700003T8_20241022T050457SQUARE.png" group-title="RUNTIME TV",BIGTIME PELICULAS GRATIS
-https://jmp2.uk/stvp-ESBC2700003T8
-#EXTINF:-1 tvg-logo="https://www.prensario.net/multimedios/imgs/68110_750.jpg" group-title="RUNTIME TV",TODO CINE
-https://jmp2.uk/plu-64b9671cdac71b0008f371df.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/cc0a135a-3a25-4b7a-84b3-d29d5ee6e4d8.jpeg" group-title="RAKUTEN TV",RAKUTEN ACCION
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/cc0a135a-3a25-4b7a-84b3-d29d5ee6e4d8.jpeg" group-title="RAKUTEN & RUNTIME TV",RAKUTEN ACCION
 ?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2022/10/Rakuten-TV-Pelis-TOP-en-directo-Online-696x392.png" group-title="RAKUTEN TV",RAKUTEN PELIS TOP
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2022/10/Rakuten-TV-Pelis-TOP-en-directo-Online-696x392.png" group-title="RAKUTEN & RUNTIME TV",RAKUTEN PELIS TOP
 https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/400caa96-4298-41ae-92a4-8a2406fc81c8.jpeg" group-title="RAKUTEN TV",RAKUTEN DRAMA
+#EXTINF:-1 tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/400caa96-4298-41ae-92a4-8a2406fc81c8.jpeg" group-title="RAKUTEN & RUNTIME TV",RAKUTEN DRAMA
 ?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2022/10/Rakuten-TV-en-Familia-en-directo-Online-696x392.png" group-title="RAKUTEN TV", RAKUTEN FAMILIA
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2022/10/Rakuten-TV-en-Familia-en-directo-Online-696x392.png" group-title="RAKUTEN & RUNTIME TV", RAKUTEN FAMILIA
 ?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/8f5f37e8-70f0-4d3d-b8cd-ce5f34d6e916.jpeg" group-title="RAKUTEN TV",RAKUTEN THRILLERS
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/8f5f37e8-70f0-4d3d-b8cd-ce5f34d6e916.jpeg" group-title="RAKUTEN & RUNTIME TV",RAKUTEN THRILLERS
 https://lix.li/xbY8NR
-#EXTINF:-1 tvg-logo="https://mytimemovienetwork.com/wp-content/uploads/2021/07/bannerJUL.png" group-title="RAKUTEN TV",MY TIME MOVIE NETWORK
+#EXTINF:-1 tvg-logo="https://mytimemovienetwork.com/wp-content/uploads/2021/07/bannerJUL.png" group-title="RAKUTEN & RUNTIME TV",MY TIME MOVIE NETWORK
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2023/04/18114951/Rakuten-1-300x169.jpg" group-title="RAKUTEN TV",RAKUTEN CRIMEN
+#EXTINF:-1 tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2023/04/18114951/Rakuten-1-300x169.jpg" group-title="RAKUTEN & RUNTIME TV",RAKUTEN CRIMEN
 https://crime-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6220/master.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800001RJ_20251111T011927SQUARE.png" group-title="RAKUTEN TV",RAKUTEN CINE FRIKI
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800001RJ_20251111T011927SQUARE.png" group-title="RAKUTEN & RUNTIME TV",RAKUTEN CINE FRIKI
 https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500004NO_20250408T021816SQUARE.png" group-title="RAKUTEN TV", RAKUTEN CIENCIA FICCION
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES500004NO_20250408T021816SQUARE.png" group-title="RAKUTEN & RUNTIME TV", RAKUTEN CIENCIA FICCION
 https://jmp2.uk/stvp-ES500004NO
-#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg" group-title="RAKUTEN TV", RAKUTEN VIKI DORAMAS
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg" group-title="RAKUTEN & RUNTIME TV", RAKUTEN VIKI DORAMAS
 https://c2332ac2eff14da0934ccff4817df4a8.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-es_RakutenViki/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES26000068D_20241126T043113SQUARE.png" group-title="RAKUTEN TV", ESTILO Y VIDA
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES26000068D_20241126T043113SQUARE.png" group-title="RAKUTEN & RUNTIME TV", ESTILO Y VIDA
 https://jmp2.uk/stvp-ES26000068D
-#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/accion_1_0.jpg" group-title="FREE TV",FREE TV ACTIO#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1600004JV_20250819T033248SQUARE.png" group-title="RAKUTEN & RUNTIME TV",Todo Crimen
+https://jmp2.uk/stvp-ES1600004JV
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png" group-title="RAKUTEN & RUNTIME TV", CINE FEEL GOOD VERDI TV 
+https://jmp2.uk/stvp-ESBC2700012RP
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20251111T011930SQUARE.png" group-title="RAKUTEN & RUNTIME TV",CINE WESTERN VAQUEROS
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700003T8_20241022T050457SQUARE.png" group-title="RAKUTEN & RUNTIME TV",BIGTIME PELICULAS GRATIS
+https://jmp2.uk/stvp-ESBC2700003T8
+#EXTINF:-1 tvg-logo="https://www.prensario.net/multimedios/imgs/68110_750.jpg" group-title="RAKUTEN & RUNTIME TV",TODO CINE
+https://jmp2.uk/plu-64b9671cdac71b0008f371df.m3u8?sd=10&rebase=on
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/accion_1_0.jpg" group-title="FREE TV",FREE TV ACTION
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16317
-#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/estelar_1_0.jpg" group-title="FREE TV", FREE TV  STELAR
+#EXTINF:-1 tvg-logo="https://img1.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/estelar_1_0.jpg" group-title="FREE TV", FREE TV STELAR
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16318
 #EXTINF:-1 tvg-logo="https://img3.static-ottera.com/prod/oly/linear_channel/thumbnails/square/213x213/live_0_0.jpg" group-title="FREE TV", FREE TV LIVE
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16329
@@ -480,7 +480,7 @@ http://209.14.108.65:8000/play/a08w/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/national_geographic_latinoamerica-mediano.png" group-title="DOCUMENTALES",NAT GEO HD
 http://186.3.191.218:8000/play/a0yc
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_theater-mediano.png" group-title="DOCUMENTALES",DISCOVERY THEATHER HD
-http://179.60.190.252:8000/play/a05n/index.m3u8?sd=10&rebase=on
+http://45.185.163.75:8000/play/a02u/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_theater-mediano.png" group-title="DOCUMENTALES",DISCOVERY THEATHER HD
 http://190.83.15.112:8000/play/a0et/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_home_and_health_latinoamerica-mediano.png" group-title="DOCUMENTALES",DISCOVERY H&H HD
@@ -488,15 +488,15 @@ http://205.235.6.29:8000/play/a0y6/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_home_and_health_latinoamerica-mediano.png" group-title="DOCUMENTALES",DISCOVERY H&H HD
 https://cablered.iptvperu.tv:1936/cablered/h&h_new/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_science-mediano.png" group-title="DOCUMENTALES",DISCOVERY SCIENCE
-http://179.60.190.252:8000/play/a0g4/index.m3u8
+http://45.185.163.75:8000/play/a0fk/index.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_science-mediano.png" group-title="DOCUMENTALES",DISCOVERY SCIENCE 
 http://190.83.15.112:8000/play/a04r/index.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_turbo-mediano.png" group-title="DOCUMENTALES",DISCOVERY TURBO
 http://190.83.15.112:8000/play/a03w/index.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_turbo-mediano.png" group-title="DOCUMENTALES",DISCOVERY TURBO
-http://179.60.190.252:8000/play/a0g2/index.m3u8
+http://45.185.163.75:8000/play/a0c8/index.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_world-mediano.png" group-title="DOCUMENTALES",DISCOVERY WORLD HD
-http://179.60.190.252:8000/play/a05b/index.m3u8
+http://45.185.163.75:8000/play/a04a/index.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_world-mediano.png" group-title="DOCUMENTALES",DISCOVERY WORLD HD
 http://190.83.15.112:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/investigation_discovery_latinoamerica-mediano.png" group-title="DOCUMENTALES",DISCOVERY ID
