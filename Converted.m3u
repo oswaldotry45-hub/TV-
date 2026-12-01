@@ -562,7 +562,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212609/playlist.m3u8
 #EXTINF:-1 group-logo="https://pictures.abebooks.com/isbn/9789875229372-es.jpg" group-title="TV INFANTIL",GALLO CLUDIO 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-212613/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="TV INFANTIL",ADULT SWIN ANIME
-http://200.7.99.59:8000/play/a0j6/index.m3u8
+http://45.185.163.75:8000/play/a01l/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="TV INFANTIL",AVI KIDS
 http://200.7.99.59:8000/play/a0j6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/ef15682060b756ab1bcf928ae9e98e7c4b459e005ad54489ab358f60ffc47001.png" group-title="TV INFANTIL",CLASICOS ANIMADOS
@@ -588,7 +588,7 @@ http://38.147.104.162:80/premium31/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.prod.website-files.com/5cf5a026c170934c311c121c/63ab4f5a7a18d4001ca360c9_UFC_FightPass_hor_neg-p-500.png" group-title="DEPORTES",UFC🥊EVENTOS
 http://38.147.104.162:80/premium32/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.prod.website-files.com/5cf5a026c170934c311c121c/63ab4f5a7a18d4001ca360c9_UFC_FightPass_hor_neg-p-500.png" group-title="DEPORTES",UFC🥊EVENTOS
-http://xv5myned.otttv.pw/iptv/ZFMBTT94BTSVQMFVDASEV6XS/2505/index.m3u8?sd=10&rebase=on
+?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/wwe-live-logo-png-28.png" group-title="DEPORTES",🥊WWE
 
 #EXTINF:-1 tvg-logo="https://assets-global.website-files.com/605a3cacba514a77ca2e6ab5/63a079313acce157b7573dd7_zappingsports.jpg" group-title="DEPORTES",ZA⚽PPING SPORTS EVENTOS
