@@ -36,7 +36,7 @@ http://181.119.185.32:8000/play/a005/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tc_television-mediano.png" group-title="TV ECUADOR", TC TELEVICION 
 http://45.188.229.33:8000/play/a0vg/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/478-4786823_canal-uno-ecuador-canal-uno-logo-png-transparent.png" group-title="TV ECUADOR",CANAL UNO 
-
+http://190.83.15.112:8000/play/a0jf/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1323_Oromar.png" group-title="TV ECUADOR",OROMAR TV
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1323_Oromar.png" group-title="TV ECUADOR",OROMAR TV
@@ -529,6 +529,22 @@ http://cdn.tvar.io/getTk247/210_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 https://m3u.tvcluboficial.com/free/ReachBot/Kip/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/93/Chespirito_Cut_1617889980592.png" group-title="TV INFANTIL",CHESPIRITO 24/7
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/153.m3u8
+#EXTINF:-1 tvg-logo="https://es.gizmodo.com/app/uploads/2015/03/buitnaepwwe3imbnh9fs.jpg" group-title="TV INFANTIL",DREAMWORKS
+http://190.60.41.52:25000/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/disney_channel-mediano.png" group-title="TV INFANTIL",DISNEY CHANNEL
+http://190.83.15.112:8000/play/a07z/index.m3u8
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/disney_junior-mediano.png" group-title="TV INFANTIL",DISNEY JUNIOR
+http://200.7.99.59:8000/play/a0it/index.m3u8
+#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tooncast-mediano.png" group-title="TV INFANTIL",TOONCAST
+http://200.7.99.59:8000/play/a0j0/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="TV INFANTIL",CARTONITO
+http://190.83.15.112:8000/play/a0c8/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cartoon_Network_logo_%282004-2010%29.svg/330px-Cartoon_Network_logo_%282004-2010%29.svg.png" group-title="TV INFANTIL",CARTOON NETWORK
+https://envivo.cncity.live/hls/envivo.m3u8
+#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_animotion2.png" group-title="TV INFANTIL",FMH ANIMOTION
+http://190.60.41.52:25000/play/a03k/index.m3u8
+#EXTINF:-1 group-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/FOX_Kids_logo.svg/960px-FOX_Kids_logo.svg.png" group-title="TV INFANTIL",FOX KIDS 2
+https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Dragon_Ball_Z_logo.svg/960px-Dragon_Ball_Z_logo.svg.png" group-title="TV INFANTIL", DRAGON BALL Z 24/7
 http://cdn.tvar.io/getTk247/206_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Dragon_Ball_Z_logo.svg/960px-Dragon_Ball_Z_logo.svg.png" group-title="TV INFANTIL", DRAGON BALL GT
@@ -536,29 +552,17 @@ http://cdn.tvar.io/getTk247/205_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/771/352/png-transparent-the-simpsons-characters-illustration-homer-simpson-marge-simpson-maggie-simpson-lisa-simpson-bart-simpson-the-simpsons-text-cartoon-fictional-character.png" group-title="TV INFANTIL",LOS SIMPSON 24/7 
 http://cdn.tvar.io/getTk247/234_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/771/352/png-transparent-the-simpsons-characters-illustration-homer-simpson-marge-simpson-maggie-simpson-lisa-simpson-bart-simpson-the-simpsons-text-cartoon-fictional-character.png" group-title="TV INFANTIL",LOS SIMPSON 24/7 
-http://200.80.230.125:5056/Live/e7e34d90f1ca8c764c09a22bf83f0a83/online-24-7.playlist.m3u8?sd=10&rebase=on
+http://200.80.230.125:5056/Live/e7e34d90f1ca8c764c09a22bf83f0a83/online-24-7.playlist.m3u8
 #EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/12/464/png-clipart-spider-man-animated-series-animated-film-fernsehserie-others.png" group-title="TV INFANTIL",SPIDER-MAN 24/7
 http://ccf.center:8444/PepinP5529/ad554585fbe6/169575
 #EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/668/489/png-clipart-x-men-logo-professor-x-cyclops-wolverine-x-men-logo-x-men-angle-fictional-characters.png" group-title="TV INFANTIL",X-MEN 24/7
 http://cdn.tvar.io/getTk247/265_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
-#EXTINF:-1 tvg-logo="https://es.gizmodo.com/app/uploads/2015/03/buitnaepwwe3imbnh9fs.jpg" group-title="TV INFANTIL",DREAMWORKS
-http://200.7.99.59:8000/play/a0mq/index.m3u8
-#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/disney_channel-mediano.png" group-title="TV INFANTIL",DISNEY CHANNEL
-http://200.7.99.59:8000/play/a0m3/index.m3u8
-#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/disney_junior-mediano.png" group-title="TV INFANTIL",DISNEY JUNIOR
-http://200.7.99.59:8000/play/a0it/index.m3u8
-#EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tooncast-mediano.png" group-title="TV INFANTIL",TOONCAST
-http://200.7.99.59:8000/play/a0j0/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="TV INFANTIL",CARTONITO
-http://200.7.99.59:8000/play/a0n0/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="TV INFANTIL",ADULT SWIN ANIME
 http://200.7.99.59:8000/play/a0j6/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="TV INFANTIL",AVI KIDS
 http://200.7.99.59:8000/play/a0j6/index.m3u8
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/ef15682060b756ab1bcf928ae9e98e7c4b459e005ad54489ab358f60ffc47001.png" group-title="TV INFANTIL",CLASICOS ANIMADOS
 https://live20.bozztv.com/giatvplayout7/giatv-209599/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cartoon_Network_logo_%282004-2010%29.svg/330px-Cartoon_Network_logo_%282004-2010%29.svg.png" group-title="TV INFANTIL",CARTOON NETWORK
-https://envivo.cncity.live/hls/envivo.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="TV INFANTIL", MAX ANIME
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-HD-Image.png" group-title="TV INFANTIL",ANIME 2
@@ -602,7 +606,7 @@ http://186.33.42.33:9969/ECDF/mpegts?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/LogoElCanalDelF%C3%BAtbolEC.png" group-title="DEPORTES",ECDF⚽SD
 http://186.33.42.33:9969/ECDF/playlist.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/LogoElCanalDelF%C3%BAtbolEC.png" group-title="DEPORTES",ECDF⚽SD
-
+http://45.226.205.96:48000/play/a08y/index.m3u8
 #EXTINF:-1 tvg-logo="https://farandula.co/wp-content/uploads/2023/04/Untitled-design-1024x1024.png" group-title="DEPORTES",PLUTO TV COPA⚽LIBERTADORES
 https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63c6e37e636b7e0007ccb635/featuredImage.jpg" group-title="DEPORTES",PLUTO TV FUTBOL⚽
