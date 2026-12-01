@@ -559,6 +559,8 @@ http://ccf.center:8444/PepinP5529/ad554585fbe6/169575
 http://cdn.tvar.io/getTk247/265_.m3u8?xauthorization=KJ+dB9nSw0K5Gscwps4Klw==
 #EXTINF:-1 tvg-logo="https://pics.filmaffinity.com/count_duckula-668133099-large.jpg" group-title="TV INFANTIL",CONDE PATULA 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-212609/playlist.m3u8
+#EXTINF:-1 group-logo="https://pictures.abebooks.com/isbn/9789875229372-es.jpg" group-title="TV INFANTIL",GALLO CLUDIO 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-212613/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="TV INFANTIL",ADULT SWIN ANIME
 http://200.7.99.59:8000/play/a0j6/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="TV INFANTIL",AVI KIDS
