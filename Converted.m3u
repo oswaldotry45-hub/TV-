@@ -123,8 +123,14 @@ https://telco.apk-media.edge-apps.net/hls/d4bhf-fflam-b5fon-7kcff.m3u8?sd=10&reb
 http://181.78.197.59:8000/play/a084/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-FAMILIAR.png" group-title="TV PELICULAS",CINE FAMILIAR
 http://190.61.44.110:2608/play/a00z/index.m3u8
-#EXTINF:-1 tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-HISPANO.png" group-title="TV PELICULAS",CINE HIAPANO
+#EXTINF:-1 tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/10/CINE-HISPANO.png" group-title="TV PELICULAS",CINE HISPANO
 http://190.61.44.110:2608/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1435__Cine.png" group-title="TV PELICULAS",+CINE 
+http://45.235.37.227/mascine/index.m3u8
+#EXTINF:-1 tvg-logo="https://sitelco.tv/img/canales/logos/68.webp" group-title="TV PELICULAS",+CINE CLASSIC
+http://45.235.37.227/mascineclassic/index.m3u8
+#EXTINF:-1 tvg-logo="https://sitelco.tv/img/canales/logos/69.webp" group-title="TV PELICULAS",+CINE FAMILY
+http://45.235.37.227/mascinefamily/index.m3u8
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/dhe-mediano.png" group-title="TV PELICULAS",DHE
 http://177.234.218.66:8083/play/a0ha/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/dhe-mediano.png" group-title="TV PELICULAS",DHE HD
@@ -445,7 +451,7 @@ https://live-manifest.production-public.tubi.io/live/820271ee-6f31-4557-b429-b82
 https://90f79c4ea0dc44b783cdb19b0f10fc2c.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/LG-es_ARTFLIXPeliculasClasicas/playlist.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5f/Dark_Teuve_2.png" group-title="CINE TERROR",DARK
 https://ryuplay.cc:8443/live/PEPE008/pepe2021uru/1299152.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1435__Cine.png" group-title="CINE TERROR" , +CINE TERROR 
+#EXTINF:-1 tvg-logo="https://sitelco.tv/img/canales/logos/70.webp" group-title="CINE TERROR" , +CINE TERROR 
 http://45.235.37.227/terrortv/index.m3u8
 #EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/348/152/png-clipart-panico-television-channel-mexico-panic-starry-internet-television-text.png" group-title="CINE TERROR",PANICO TV 
 http://181.78.8.199:8000/play/a0bt/index.m3u8?sd=10&rebase=on
