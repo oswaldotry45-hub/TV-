@@ -91,7 +91,7 @@ https://ryuplay.cc:8443/live/PEPE008/pepe2021uru/1188392.m3u8
 https://ryuplay.cc:8443/live/PEPE008/pepe2021uru/1200682.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Disney%2B_logo.svg/960px-Disney%2B_logo.svg.png" group-title="TV PELICULAS",CINE DISNEY+
 https://ryuplay.cc:8443/live/PEPE008/pepe2021uru/1202811.m3u8
-#EXTINF:-1 tvg-logo="https://es.wikipedia.org/wiki/Archivo:Paramount%2B_logo.png" group-title="TV PELICULAS",PARAMOUNT+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Paramount_Global_Logo.svg/960px-Paramount_Global_Logo.svg.png" group-title="TV PELICULAS",PARAMOUNT+
 http://45.224.96.220:18000/play/a0cj/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Amc_logo_2013.png" group-title="TV PELICULAS", AMC HD
 http://177.234.218.66:8083/play/a0j4/index.m3u8?sd=10&rebase=on
