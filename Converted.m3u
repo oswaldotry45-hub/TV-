@@ -956,6 +956,8 @@ http://45.228.234.9:8000/play/a06b/index.m3u8
 http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6OmZbN3i8_gdbZ4YueHVwJ-9U8dAoJriCuMimPo3ZKg&s" group-title="DEPORTES",SKY SPORTS NFL
 http://38.147.104.162:80/premium37/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Universo_2017.svg/960px-Universo_2017.svg.png" group-title="DEPORTES",UNIVERSO HD 
+http://15.204.246.24:8080/UNIVERSO/index.m3u8
 #EXTINF:-1 tvg-logo="https://media.info/l/o/6/6595.1491352332.png" group-title="DEPORTES",BEIN SPORTS Ñ HD 
 
 #EXTINF:-1 tvg-logo="https://media.info/l/o/6/6595.1491352332.png" group-title="DEPORTES",US BEIN SPORTS 
