@@ -581,8 +581,8 @@ https://live20.bozztv.com/giatvplayout7/giatv-209599/index.m3u8
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-HD-Image.png" group-title="TV INFANTIL",ANIME 2
 https://live20.bozztv.com/giatvplayout7/giatv-209624/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://ragnarokargumental3.wordpress.com/wp-content/uploads/2016/10/locomotion_by_minino.png" group-title="TV INFANTIL",LOCOMOTION ANIME
-https://live20.bozztv.com/akamaissh101/ssh101/myevent2025/chunks.m3u8
+#EXTINF:-1 tvg-logo="" group-title="TV INFANTIL",JANIMOTION ANIME
+https://janimotion.com/hls/janimotion/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64666345f3f5b1000882bfb4/featuredImage.jpg", group-title="TV INFANTIL",SUPER CAMPEONES
 https://jmp2.uk/plu-64666345f3f5b1000882bfb4.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bob_esponja_logotipo.svg/960px-Bob_esponja_logotipo.svg.png" group-title="TV INFANTIL",BOB ESPONJA 24/7
@@ -1082,6 +1082,8 @@ https://live-manifest.production-public.tubi.io/live/79123cfa-756c-4d5e-9f66-267
 https://github.com/oswaldotry45-hub/TV-/blob/main/Converted.m3u
 #EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/735c2b7253c551ae9f07b07ea5278b75/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1734562631849_ROKU-Deportes-InfoHUD-1.png" group-title="DEPORTES",Canela.TV Deportes
 https://jmp2.uk/rok-735c2b7253c551ae9f07b07ea5278b75.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="NOTICIAS",TV Legislativa Asamblea Nacional del Ecuador
+https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/108_RTU_TV.png" group-title="NOTICIAS",RTU NOTICIAS ECUADOR
 http://45.224.97.181:9999/RTU/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://vitotvo.com/wp-content/uploads/2023/12/LOGO-DV-768x768.png" group-title="TV ECUADOR",VITO TV 
