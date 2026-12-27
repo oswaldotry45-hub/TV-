@@ -240,9 +240,9 @@ http://181.78.197.59:8000/play/a06t/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiL3kU8oVMwprGH28ACTDurp0XAYxsJD6yQJPrJKOEWg&s=10" group-title="TV PELICULAS", CANAL STV
 http://tiquiciatv.com:1935/stv/web/playlist.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tnt_latinoamerica-mediano.png" group-title="TV PELICULAS",TNT
-http://181.78.197.59:8000/play/a07u/index.m3u8?sd=10&rebase=on
+https://cablered.iptvperu.tv:1936/cablered/tnt_new/playlist.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tnt_latinoamerica-mediano.png" group-title="TV PELICULAS",TNT
-http://45.5.117.57:8200/play/a03c/index.m3u8?sd=10&rebase=on
+http://138.121.15.230:9002/TNT/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/tnt-series-lam.png" group-title="TV PELICULAS", TNT Series HD
 http://45.188.229.33:8000/play/a1js/index.m3u8?sd=10&rebase=on
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/tnt-series-lam.png" group-title="TV PELICULAS", TNT Series HD
